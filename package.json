@@ -1,0 +1,11 @@
+{
+  "name": "kettu-xcode-dark-theme",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Xcode-Dark theme for Kettu (kettu.sh), inspired by IntelliJ IDEA Xcode-Dark",
+  "scripts": {
+    "validate": "node scripts/validate.mjs",
+    "install:local": "node scripts/install.mjs"
+  }
+}
