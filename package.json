@@ -3,6 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
+  "license": "MIT",
   "description": "Xcode-Dark theme for Kettu (kettu.sh), inspired by IntelliJ IDEA Xcode-Dark",
   "scripts": {
     "validate": "node scripts/validate.mjs",
